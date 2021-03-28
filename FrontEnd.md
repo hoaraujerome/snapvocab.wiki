@@ -9,5 +9,7 @@ https://medium.com/datafire-io/simple-backends-four-ways-to-implement-a-contact-
 
 https://nearcyan.com/you-probably-dont-need-recaptcha/
 
+https://blog.webf.zone/contemporary-front-end-architectures-fb5b500b0231
+
 
 

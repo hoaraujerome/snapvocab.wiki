@@ -7,3 +7,7 @@ https://itnext.io/how-to-make-form-submissions-secure-on-an-api-website-d80bcfdb
 
 https://medium.com/datafire-io/simple-backends-four-ways-to-implement-a-contact-us-form-on-a-static-website-10fc430984a4 
 
+https://nearcyan.com/you-probably-dont-need-recaptcha/
+
+
+
